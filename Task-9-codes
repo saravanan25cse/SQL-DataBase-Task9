@@ -1,0 +1,24 @@
+EXPLAIN QUERY PLAN
+SELECT * FROM Students1;
+
+
+EXPLAIN QUERY PLAN
+SELECT * FROM Students1
+WHERE student_id = 101;
+
+
+EXPLAIN QUERY PLAN
+SELECT * FROM Students1
+WHERE department = 'CSE';
+
+
+EXPLAIN QUERY PLAN
+SELECT * FROM Students1
+WHERE marks > 85;
+
+
+EXPLAIN QUERY PLAN
+SELECT Students1.student_name, Courses1.course_name
+FROM Students1
+INNER JOIN Courses1
+ON Students1.course_id = Courses1.course_id;
