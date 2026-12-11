@@ -1,0 +1,36 @@
+CREATE TABLE Students1 (
+    student_id INTEGER PRIMARY KEY,
+    student_name TEXT,
+    department TEXT,
+    marks INTEGER,
+    course_id INTEGER
+);
+
+CREATE TABLE Courses1 (
+    course_id INTEGER PRIMARY KEY,
+    course_name TEXT
+);
+
+INSERT INTO Students1 VALUES
+(101, 'Arun', 'CSE', 90, 1),
+(102, 'Bala', 'ECE', 75, 2),
+(103, 'Divya', 'IT', 85, 1),
+(104, 'Kumar', 'CSE', 95, 3),
+(105, 'Priya', 'ECE', 80, 2),
+(106, 'Ravi', 'CSE', 88, 1),
+(107, 'Meena', 'IT', 92, 3),
+(108, 'Sanjay', 'ECE', 70, 2);
+
+INSERT INTO Courses1 VALUES
+(1, 'Java'),
+(2, 'Python'),
+(3, 'SQL');
+
+CREATE INDEX idx_student1_department
+ON Students1(department);
+
+CREATE INDEX idx_student1_marks
+ON Students1(marks);
+
+CREATE INDEX idx_student1_course
+ON Students1(course_id);
